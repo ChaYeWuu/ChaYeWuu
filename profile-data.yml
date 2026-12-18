@@ -1,0 +1,71 @@
+profile:
+  username: ChaYeWuu
+  display_name: ChaYeWuu
+  avatar_url: https://avatars.githubusercontent.com/u/56117290?v=4
+  email: 2409507103@qq.com
+  footer_zh: 先做对自己有用的东西，也希望恰好能帮到你。
+banner:
+  title: ChaYeWuu
+  subtitle: '@ChaYeWuu'
+  domain: github.com/ChaYeWuu
+  tagline: 内核漏洞 / HyperOS 应用 / Minecraft 模组
+  tiles:
+  - icon: cpu
+    title: 内核与 Root
+    detail: CVE / 玄戒 O1
+  - icon: phone
+    title: 系统与应用
+    detail: HyperOS / Miuix
+  - icon: gamepad
+    title: 游戏模组
+    detail: Minecraft / Fabric
+  - icon: puzzle
+    title: 工具与插件
+    detail: DeepSeek Harness
+pills:
+- id: repos
+  label: 全部项目
+  icon: grid
+  href: https://github.com/ChaYeWuu?tab=repositories
+- id: hyperday
+  label: 倒数日应用
+  icon: clock
+  href: https://github.com/ChaYeWuu/HyperDay
+- id: email
+  label: 邮件联系
+  icon: mail
+  href: mailto:2409507103@qq.com
+- id: github
+  label: GitHub 主页
+  icon: code
+  href: https://github.com/ChaYeWuu
+projects:
+  featured:
+  - repo: XRING-CVE-2026-143204
+    icon: cpu
+    category: 内核与 Root
+    language: C
+    summary_lines:
+    - CVE-2026-143204 一键 root，玄戒 O1 家族三款机型
+    - 内核 6.18.21 · 可选 KernelSU / SukiSU Nova / KernelSU Next / 7kimisu
+  - repo: prague-CVE-2026-99491
+    icon: cpu
+    category: 内核与 Root
+    language: C
+    summary_lines:
+    - REDMI K90 Max / K Pad 2 · wacom HID UAF 提权
+    - CVE-2026-99491 获取 ROOT 并加载 KernelSU 模块
+  - repo: HyperDay
+    icon: phone
+    category: 系统应用
+    language: Kotlin
+    summary_lines:
+    - 基于 Miuix（HyperOS 设计语言）的 Android 倒数日应用
+    - 液态玻璃材质 · 莫奈动态取色 · 官方动态混色背景
+  - repo: Hyper-Heartrate
+    icon: gamepad
+    category: 游戏模组
+    language: Java
+    summary_lines:
+    - 适用于标准 GATT 设备的 Minecraft Fabric 心率显示 Mod
+    - 心率数据直接显示在游戏里
