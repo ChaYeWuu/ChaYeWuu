@@ -41,13 +41,13 @@ pills:
   href: https://github.com/ChaYeWuu
 projects:
   featured:
-  - repo: XRING-CVE-2026-143204
+  - repo: XRING-CVE-2026-99491
     icon: cpu
     category: 内核与 Root
     language: C
     summary_lines:
-    - CVE-2026-143204 一键 root，玄戒 O1 家族三款机型
-    - 内核 6.18.21 · 可选 KernelSU / SukiSU Nova / KernelSU Next / 7kimisu
+    - XRING O1 家族设备 · wacom HID UAF 提权
+    - CVE-2026-99491 获取 ROOT 并加载 KernelSU 模块
   - repo: prague-CVE-2026-99491
     icon: cpu
     category: 内核与 Root
