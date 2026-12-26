@@ -41,20 +41,13 @@ pills:
   href: https://github.com/ChaYeWuu
 projects:
   featured:
-  - repo: XRING-CVE-2026-99491
+  - repo: xring-CVE-2026-98260-OS4.0
     icon: cpu
     category: 内核与 Root
     language: C
     summary_lines:
-    - XRING O1 家族设备 · wacom HID UAF 提权
-    - CVE-2026-99491 获取 ROOT 并加载 KernelSU 模块
-  - repo: prague-CVE-2026-99491
-    icon: cpu
-    category: 内核与 Root
-    language: C
-    summary_lines:
-    - REDMI K90 Max / K Pad 2 · wacom HID UAF 提权
-    - CVE-2026-99491 获取 ROOT 并加载 KernelSU 模块
+    - 玄戒 O1 家族一键 Root · 内核 6.18.21
+    - Pad 7S Pro / Pad 7 Ultra / 15S Pro · 支持多种 KSU
   - repo: HyperDay
     icon: phone
     category: 系统应用
@@ -62,10 +55,17 @@ projects:
     summary_lines:
     - 基于 Miuix（HyperOS 设计语言）的 Android 倒数日应用
     - 液态玻璃材质 · 莫奈动态取色 · 官方动态混色背景
-  - repo: Hyper-Heartrate
-    icon: gamepad
-    category: 游戏模组
-    language: Java
+  - repo: prague-CVE-2026-99491
+    icon: cpu
+    category: 内核与 Root
+    language: C
     summary_lines:
-    - 适用于标准 GATT 设备的 Minecraft Fabric 心率显示 Mod
-    - 心率数据直接显示在游戏里
+    - REDMI K90 Max / K Pad 2 · wacom HID UAF 提权
+    - CVE-2026-99491 获取 ROOT 并加载 KernelSU 模块
+  - repo: XRING-CVE-2026-99491
+    icon: cpu
+    category: 内核与 Root
+    language: C
+    summary_lines:
+    - XRING O1 家族设备 · wacom HID UAF 提权
+    - CVE-2026-99491 获取 ROOT 并加载 KernelSU 模块
